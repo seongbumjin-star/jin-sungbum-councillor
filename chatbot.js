@@ -9,24 +9,24 @@
   let useApi = true;
 
   const css = `
-.jc-btn{position:fixed;right:20px;bottom:20px;z-index:90;width:60px;height:60px;border-radius:50%;border:0;background:#102b42;color:#d8ed77;box-shadow:0 8px 24px rgba(0,0,0,.25);cursor:pointer;display:grid;place-items:center}
+.jc-btn{position:fixed;right:20px;bottom:20px;z-index:90;width:60px;height:60px;border-radius:50%;border:0;background:#1D4FA0;color:#FFFFFF;box-shadow:0 8px 24px rgba(0,0,0,.25);cursor:pointer;display:grid;place-items:center}
 .jc-btn svg{width:30px;height:30px}
-.jc-btn:focus-visible{outline:3px solid #bf461f;outline-offset:3px}
-.jc-panel{padding:0!important;margin:0;position:fixed;right:20px;bottom:92px;z-index:91;width:min(360px,calc(100vw - 32px));height:min(540px,calc(100vh - 120px));background:#fff;border:1px solid #d9e0e2;border-radius:14px;box-shadow:0 16px 48px rgba(0,0,0,.22);display:flex;flex-direction:column;overflow:hidden;font-family:"Noto Sans KR",sans-serif}
+.jc-btn:focus-visible{outline:3px solid #163C7A;outline-offset:3px}
+.jc-panel{padding:0!important;margin:0;position:fixed;right:20px;bottom:92px;z-index:91;width:min(360px,calc(100vw - 32px));height:min(540px,calc(100vh - 120px));background:#fff;border:1px solid #D6DBE1;border-radius:14px;box-shadow:0 16px 48px rgba(0,0,0,.22);display:flex;flex-direction:column;overflow:hidden;font-family:"IBM Plex Sans KR",sans-serif}
 .jc-panel[hidden]{display:none}
-.jc-head{background:#102b42;color:#fff;padding:12px 14px;display:flex;align-items:center;justify-content:space-between}
+.jc-head{background:#1D4FA0;color:#fff;padding:12px 14px;display:flex;align-items:center;justify-content:space-between}
 .jc-head b{font-size:16px}
 .jc-close{background:none;border:0;color:#fff;font-size:20px;cursor:pointer;width:36px;height:36px}
 .jc-log{flex:1;overflow-y:auto;padding:14px;background:#f6f5f0;display:flex;flex-direction:column;gap:10px}
 .jc-msg{max-width:85%;padding:10px 12px;border-radius:12px;font-size:15px;line-height:1.6;white-space:pre-wrap;word-break:keep-all;overflow-wrap:anywhere}
-.jc-bot{background:#fff;border:1px solid #d9e0e2;color:#102b42;align-self:flex-start}
-.jc-me{background:#167c79;color:#fff;align-self:flex-end}
+.jc-bot{background:#fff;border:1px solid #D6DBE1;color:#1C2430;align-self:flex-start}
+.jc-me{background:#1D4FA0;color:#fff;align-self:flex-end}
 .jc-quick{display:flex;flex-direction:column;gap:6px;align-self:flex-start;max-width:90%}
-.jc-quick button{text-align:left;font:inherit;font-size:14px;padding:8px 12px;border:1px solid #167c79;background:#fff;color:#167c79;border-radius:999px;cursor:pointer}
+.jc-quick button{text-align:left;font:inherit;font-size:14px;padding:8px 12px;border:1px solid #1D4FA0;background:#fff;color:#1D4FA0;border-radius:999px;cursor:pointer}
 .jc-quick button:hover{background:#e8efec}
-.jc-form{display:flex;gap:6px;padding:10px;border-top:1px solid #d9e0e2;background:#fff}
+.jc-form{display:flex;gap:6px;padding:10px;border-top:1px solid #D6DBE1;background:#fff}
 .jc-form input{flex:1;min-width:0;font:inherit;font-size:15px;padding:10px;border:1px solid #b9c8cf;border-radius:8px}
-.jc-form button{font:inherit;font-weight:700;padding:0 14px;border:0;border-radius:8px;background:#102b42;color:#fff;cursor:pointer}
+.jc-form button{font:inherit;font-weight:700;padding:0 14px;border:0;border-radius:8px;background:#1D4FA0;color:#fff;cursor:pointer}
 .jc-note{margin:0;padding:0 12px 10px;background:#fff;font-size:12px;color:#4c616d}
 @media(max-width:480px){.jc-btn{right:14px;bottom:14px}.jc-panel{right:8px;bottom:84px;width:calc(100vw - 16px)}}`;
 
