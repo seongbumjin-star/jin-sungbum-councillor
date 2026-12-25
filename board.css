@@ -1,0 +1,25 @@
+/* 주민게시판과 승인 화면 전용. 색과 글꼴은 site.css 변수를 씁니다. */
+.bd-post{padding:28px 0;border-bottom:1px solid var(--line)}
+#bd-list,.ad-list{border-top:2px solid var(--ink);margin-bottom:24px}
+.detail .bd-post h2{font-size:22px;margin:0 0 4px}
+.detail .bd-meta{font-size:15px;color:var(--muted);margin:0 0 12px}
+.detail .bd-body{white-space:pre-wrap;margin:0}
+.bd-write{margin-top:56px;padding-top:28px;border-top:2px solid var(--ink)}
+.bd-write[hidden],.bd-btn[hidden],#ad-panel[hidden]{display:none}
+.detail .bd-write h2{margin-top:0}
+.bd-field{margin-bottom:20px}
+.bd-field label{display:block;font-weight:600;margin-bottom:6px}
+.bd-field small{font-weight:400;color:var(--muted);margin-left:6px}
+.bd-field input,.bd-field textarea{width:100%;font:400 17px/1.6 var(--sans);color:var(--ink);background:var(--white);border:1px solid #7C8794;border-radius:4px;padding:11px 14px}
+.bd-field textarea{min-height:180px;resize:vertical}
+.bd-agree{display:flex;gap:10px;align-items:flex-start;margin-bottom:20px;font-size:16px}
+.bd-agree input{width:20px;height:20px;margin-top:4px;flex:none}
+.bd-trap{position:absolute;left:-9999px}
+.bd-btn{font:600 16px var(--sans);min-height:48px;padding:0 22px;border-radius:4px;border:1.5px solid var(--blue);background:var(--blue);color:var(--white);cursor:pointer}
+.bd-btn:hover{background:var(--blue-deep)}
+.bd-btn.line{background:transparent;color:var(--blue)}
+.bd-btn.line:hover{background:var(--sky)}
+.bd-btn:disabled{opacity:.55;cursor:default}
+.detail .bd-msg{margin:14px 0 0;min-height:1.85em}
+.detail .bd-msg.err{color:#A32020}
+.bd-act{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}

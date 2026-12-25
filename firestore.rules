@@ -1,0 +1,42 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    // 관리자: Firebase 콘솔에서 admins 컬렉션에 문서 ID = UID로 직접 등록한 계정
+    function isAdmin() {
+      return request.auth != null
+        && exists(/databases/$(database)/documents/admins/$(request.auth.uid));
+    }
+    // 전화번호·주민등록번호 형태가 없는지 확인
+    function noPrivateInfo(text) {
+      return !text.matches('(?s).*01[0-9][-. ]?[0-9]{3,4}[-. ]?[0-9]{4}.*')
+        && !text.matches('(?s).*[0-9]{6}[- ]?[1-8][0-9]{6}.*');
+    }
+    function validText(text, min, max) {
+      return text is string && text.size() >= min && text.size() <= max && noPrivateInfo(text);
+    }
+    function validPost(d) {
+      return d.keys().hasOnly(['name', 'title', 'body', 'createdAt'])
+        && d.keys().hasAll(['name', 'title', 'body', 'createdAt'])
+        && validText(d.name, 1, 20)
+        && validText(d.title, 2, 60)
+        && validText(d.body, 5, 1000)
+        && d.createdAt == request.time;
+    }
+
+    // 승인 대기 글: 누구나 새로 쓸 수만 있고, 읽기·수정·삭제는 관리자만
+    match /pending/{id} {
+      allow create: if validPost(request.resource.data) || isAdmin();
+      allow read, update, delete: if isAdmin();
+    }
+    // 공개된 글: 누구나 읽고, 쓰기는 관리자만
+    match /posts/{id} {
+      allow read: if true;
+      allow write: if isAdmin();
+    }
+    // 관리자 명단: 본인 등록 여부만 확인 가능, 변경은 콘솔에서만
+    match /admins/{uid} {
+      allow get: if request.auth != null && request.auth.uid == uid;
+    }
+    // 위에 없는 나머지는 모두 막힙니다.
+  }
+}
