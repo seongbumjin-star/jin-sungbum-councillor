@@ -1,4 +1,4 @@
-/* 주민게시판과 승인 화면 전용. 색과 글꼴은 site.css 변수를 씁니다. */
+/* 자유게시판과 승인 화면 전용. 색과 글꼴은 site.css 변수를 씁니다. */
 .bd-post{padding:16px 0;border-bottom:1px solid var(--line)}
 #bd-list,.ad-list{border-top:2px solid var(--ink);margin-bottom:24px}
 .detail .bd-post h2{font-size:21px;margin:0 0 2px}

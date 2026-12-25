@@ -1,4 +1,4 @@
-// 주민게시판: 공개된 글 보기와 글쓰기
+// 자유게시판: 공개된 글 보기와 글쓰기
 import { isConfigured, listPosts, submitPost } from "./board-store.js";
 import { hasPrivateInfo, renderPost } from "./board-common.js";
 
