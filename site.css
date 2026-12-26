@@ -412,3 +412,6 @@ dialog.viewer button{position:fixed;top:16px;right:16px;font:600 16px var(--sans
 .local-topic{margin:0 0 12px}
 .local-topic a{font-weight:600;color:var(--blue);font-size:16px}
 .local-recs .local-topic a{display:inline;padding:0;border:0;grid-template-columns:none}.local-recs .local-topic{padding:0 0 14px}
+.sns a{display:inline-flex;align-items:center;gap:8px;padding:10px 16px 10px 12px}
+.sns .sns-ico{width:22px;height:22px;flex:none;fill:var(--c)}
+.sns a:hover .sns-ico{transform:scale(1.08)}
