@@ -415,3 +415,4 @@ dialog.viewer button{position:fixed;top:16px;right:16px;font:600 16px var(--sans
 .sns a{display:inline-flex;align-items:center;gap:8px;padding:10px 16px 10px 12px}
 .sns .sns-ico{width:22px;height:22px;flex:none;fill:var(--c)}
 .sns a:hover .sns-ico{transform:scale(1.08)}
+.gallery button,.daily-grid button,.gallery-open{width:100%}
